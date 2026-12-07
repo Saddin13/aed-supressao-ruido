@@ -1,0 +1,16 @@
+# Octave / MATLAB
+octave-workspace
+*.asv
+*.m~
+*.mat
+slprj/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Pacote de entrega (gerado para o Teams, nao precisa ir pro GitHub)
+*.zip
+*.rar
+*.7z
