@@ -1,5 +1,7 @@
 function [x, fs] = ler_wav(arquivo)
-% LER_WAV  Le um arquivo .wav sem depender do audioread.
+%   LER_WAV  Le um arquivo .wav sem depender do audioread.
+%
+%   Meu windows tava bloqueando.
 %
 %   [x, fs] = ler_wav(arquivo)
 %

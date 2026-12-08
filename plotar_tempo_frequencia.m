@@ -26,13 +26,17 @@ function plotar_tempo_frequencia(x, fs, titulo, cor, fmax)
   plot(t, x, 'Color', cor);
   grid on;
   xlim([0 t(end)]);
+  % Eixo vertical simetrico em torno de 0: o zero fica no meio do grafico
+  % (sem isso o Octave escolhe os limites sozinho, ex.: de -0.4 a 0.2).
+  lim_y = 1.1 * max(abs(x));
+  ylim([-lim_y lim_y]);
   xlabel('Tempo (s)');
   ylabel('Amplitude');
   title([titulo ' - dominio do tempo']);
 
   % Espectro unilateral:
   %  - a FFT devolve N pontos de 0 a fs (o lado de fs/2 a fs e o espelho
-  %    das frequencias negativas), entao guardamos so a primeira metade;
+  %    das frequencias negativas), entao guardei so a primeira metade;
   %  - dividir por N deixa a amplitude independente da duracao do audio;
   %  - multiplicar por 2 (menos o termo DC) soma a energia que estava na
   %    metade negativa do espectro.
